@@ -1,4 +1,5 @@
 REFERENCES
+
 [1] 2018. 2018 serverless community survey: huge growth in serverless usage. https://www.serverless.com/blog/2018-serverless-community-surveyhuge-
 growth-usage. Retrieved on May 01, 2022.
 [2] 2019. A research and markets report. https://www.researchandmarkets.com/reports/4828585/serverless-architecture-market-by-deployment.
